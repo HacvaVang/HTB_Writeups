@@ -1,0 +1,24 @@
+# Nmap 7.98 scan initiated Tue Oct 13 02:56:42 2026 as: /usr/lib/nmap/nmap --privileged -sC -sV -v --reason -oA ../nmap/touch 10.129.60.166
+Nmap scan report for 10.129.60.166 (10.129.60.166)
+Host is up, received echo-reply ttl 127 (0.11s latency).
+Not shown: 996 filtered tcp ports (no-response)
+PORT     STATE SERVICE       REASON          VERSION
+135/tcp  open  msrpc         syn-ack ttl 127 Microsoft Windows RPC
+3389/tcp open  ms-wbt-server syn-ack ttl 127 Microsoft Terminal Service
+5985/tcp open  http          syn-ack ttl 127 Microsoft HTTPAPI httpd 2.0 (SSDP/UPnP)
+|_http-title: Not Found
+|_http-server-header: Microsoft-HTTPAPI/2.0
+8443/tcp open  http          syn-ack ttl 127 Microsoft HTTPAPI httpd 2.0 (SSDP/UPnP)
+| http-title: Nexion DeviceHub - Login
+|_Requested resource was /login
+|_http-cors: GET POST PUT OPTIONS
+| http-methods: 
+|_  Supported Methods: GET HEAD POST OPTIONS
+|_http-favicon: Unknown favicon MD5: 3ED9B25E54B8EC721B21AD7D869875D0
+|_http-server-header: Microsoft-HTTPAPI/2.0
+|_http-trane-info: Problem with XML parsing of /evox/about
+Service Info: OS: Windows; CPE: cpe:/o:microsoft:windows
+
+Read data files from: /usr/share/nmap
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Tue Oct 13 02:58:33 2026 -- 1 IP address (1 host up) scanned in 111.18 seconds
